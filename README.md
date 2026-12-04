@@ -1,22 +1,54 @@
-<h1 align="center">Hiya👋, I'm Mohikshit Ghorai</h1>
-<h3 align="center">The Developer who Designs</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=psycocodes&label=Profile%20views&color=0e75b6&style=flat" alt="psycocodes" /> </p>
+# Mohikshit Ghorai
+
+Developer and Designer. UI/UX, full-stack and Web3, from Kolkata.
+
+<a href="https://mohikshitghorai.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/mohikshitghorai"><img src="https://img.shields.io/badge/LinkedIn-000000?style=flat-square" alt="LinkedIn"></a>
+<a href="https://x.com/mohikshitghorai"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
+<a href="https://psycocodes.itch.io"><img src="https://img.shields.io/badge/itch.io-000000?style=flat-square&logo=itchdotio&logoColor=white" alt="itch.io"></a>
+<a href="https://bit.ly/mohikshitghorai-resume-uiux"><img src="https://img.shields.io/badge/Resume-000000?style=flat-square&logo=readdotcv&logoColor=white" alt="Resume"></a>
+
+</div>
+
+<br>
 
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://codepen.io/mohikshit-ghorai" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="mohikshit-ghorai" height="30" width="40" /></a>
-<a href="https://twitter.com/mohikshitghorai" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="mohikshitghorai" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/mohikshit-ghorai-9612b4322" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mohikshit-ghorai-9612b4322" height="30" width="40" /></a>
-<a href="https://instagram.com/psycoisbored" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="psycoisbored" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/jxmg6cjk1i" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="jxmg6cjk1i" height="30" width="40" /></a>
+- **5× hackathon winner.** Won several hackathons in various fields and ranked 512 of 30,000 in the Amazon ML Challenge 2026.
+- Former **UI/UX Lead** at GDG on Campus HITK. Studying **AI & ML** at Heritage Institute of Technology and **Data Science** at IIT Madras.
+- **Now building** [Kazashi](https://github.com/psycocodes/kazashi), a post-quantum release log, and [yet-another-dynamic-island](https://github.com/psycocodes/yet-another-dynamic-island) for Hyprland.
+- **Recently shipped** [Sereno](https://github.com/letsbecool9792/sereno) at ETHGlobal Mumbai and [SupaWallet](https://github.com/psycocodes/supawallet) at the MLH Solana Hackathon.
+
+<br>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/000000/psycocodes" width="100%" alt="psycocodes' GitHub contributions over the last year">
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<br>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=psycocodes&show_icons=true&locale=en&layout=compact" alt="psycocodes" /></p>
+<div align="center">
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=psycocodes&" alt="psycocodes" /></p>
+<img src="https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white" alt="React">
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+<img src="https://img.shields.io/badge/React_Native-000000?style=flat-square&logo=expo&logoColor=white" alt="React Native">
+<img src="https://img.shields.io/badge/Tailwind-000000?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+<img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/PyTorch-000000?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
+<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
+<img src="https://img.shields.io/badge/Solidity-000000?style=flat-square&logo=solidity&logoColor=white" alt="Solidity">
+<img src="https://img.shields.io/badge/Kotlin-000000?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
+<img src="https://img.shields.io/badge/QML-000000?style=flat-square&logo=qt&logoColor=white" alt="QML">
+<br>
+<img src="https://img.shields.io/badge/Figma-000000?style=flat-square&logo=figma&logoColor=white" alt="Figma">
+<img src="https://img.shields.io/badge/Blender-000000?style=flat-square&logo=blender&logoColor=white" alt="Blender">
+<img src="https://img.shields.io/badge/Photoshop-000000?style=flat-square" alt="Photoshop">
+<img src="https://img.shields.io/badge/Illustrator-000000?style=flat-square" alt="Illustrator">
+<img src="https://img.shields.io/badge/Godot-000000?style=flat-square&logo=godotengine&logoColor=white" alt="Godot">
+<img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity">
+<img src="https://img.shields.io/badge/Arch_Linux-000000?style=flat-square&logo=archlinux&logoColor=white" alt="Arch Linux">
+<img src="https://img.shields.io/badge/Hyprland-000000?style=flat-square&logo=hyprland&logoColor=white" alt="Hyprland">
 
+</div>
