@@ -24,10 +24,12 @@ Developer and Designer. UI/UX, full-stack and Web3, from Kolkata.
 
 <br>
 
+- ~600 plays on <a href="psycocodes.itch.io/deadzone"> deadzone </a>
 - **5× hackathon winner.** Won several hackathons in various fields and ranked 512 of 30,000 in the Amazon ML Challenge 2026.
 - Former **UI/UX Lead** at GDG on Campus HITK. Studying **AI & ML** at Heritage Institute of Technology and **Data Science** at IIT Madras.
-- **Now building** [Kazashi](https://github.com/psycocodes/kazashi), a post-quantum release log, and [yet-another-dynamic-island](https://github.com/psycocodes/yet-another-dynamic-island) for Hyprland.
-- **Recently shipped** [Sereno](https://github.com/letsbecool9792/sereno) at ETHGlobal Mumbai and the Solana Port of it  [SupaWallet](https://github.com/psycocodes/supawallet) at the MLH Solana Hackathon.
+- **Now building** [yet-another-dynamic-island](https://github.com/psycocodes/yet-another-dynamic-island) for Hyprland.
+- **Recently shipped**
+[Kazashi](https://github.com/psycocodes/kazashi), a post-quantum release log [Sereno](https://github.com/letsbecool9792/sereno) at ETHGlobal Mumbai and the Solana Port of it  [SupaWallet](https://github.com/psycocodes/supawallet) at the MLH Solana Hackathon.
 
 <br>
 
